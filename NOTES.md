@@ -28,7 +28,7 @@
 
 | mcp-server-dev Plugin | Installed |
 
-| cf CLI check | 1.1.0 (manual check; Claude project check pending) |
+| cf CLI check | 1.1.0 (successfully verified locally using PowerShell; Claude integration pending) |
 
 
 
@@ -90,13 +90,9 @@ I will improve my TypeScript, SQL, API and MCP development skills and become mor
 
 \- Verify Claude can access the local project folder.
 
-\- Complete Claude-based cf CLI check.
+\- Verify Claude Project integration with the local repository.
 
-\- Review NOTES.md in GitHub Desktop.
+\- Review and complete any remaining readiness checks.
 
-\- Commit with message: step-00: readiness check
-
-\- Create tag: step-00-done
-
-\- Push changes to origin.
+\- Commit and push any final updates to GitHub.
 
