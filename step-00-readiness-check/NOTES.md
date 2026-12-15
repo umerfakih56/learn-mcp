@@ -21,18 +21,19 @@ Based on the existing root `NOTES.md`, updated to clearly separate completed che
 
 | Check | Status | What was verified / not verified |
 |---|---|---|
-| 1. Git and GitHub | Completed (setup verified) | Verified from notes/local repo state: fork cloned locally; origin and upstream remotes configured. Local `step-00-done` tag exists (created earlier) and must be updated to point to the final NOTES commit after review. Not independently re-verified in this inspection: GitHub Desktop diff/commit/tag/push workflow was completed by the learner. |
+| 1. Git and GitHub | Completed (setup verified) | Verified from notes/local repo state: fork cloned locally; origin and upstream remotes configured. The previous NOTES commit and `step-00-done` tag were pushed successfully (reported). This newly proposed NOTES update is still pending review, commit, tag update, and push. Not independently re-verified in this inspection: GitHub Desktop diff/commit/tag/push workflow was completed by the learner. |
 | 2. Terminal | Completed (reported) | Reported as verified: PowerShell navigation, Node.js, npm, Git, and environment variable commands worked. Not re-run during this inspection. |
 | 3. Reading TypeScript | Concept-based check passed | Understood from the exercise: whole-number validation, `await` before `fetch`, and HTTP 404 error handling. No code was executed for this check. |
 | 4. HTTP / JSON / APIs | Completed (reported) | Reported as verified: GitHub API returned HTTP 200 for a valid repository and HTTP 404 for a nonexistent repository. Not re-run during this inspection. |
 | 5. SQL basics | Concept-based check passed | Exercise result understood: expected output `Karachi Foods | 500`; `orders.customer_id` references `customers.id`. No SQL was executed for this check. |
 | 6. Keeping secrets safe | Completed (reported) | Reported as verified: `.dev.vars` is ignored by Git; `.env` and secret-file ignore rules verified. |
-| 7. Working with Claude in a Claude project | Partial / not independently verified | Reported: Claude Project created, GitHub repository connected, project instructions saved, and `mcp-server-dev` plugin installed. Not verified: Claude Code/local folder access in the Claude project, and Claude-project skill/permission checks. OpenCode successfully inspected the local repository in read-only mode as a free workflow alternative; this does **not** confirm Claude Code or Claude's local folder access. |
+| 7. Working with Claude in a Claude project | Partial / not independently verified | Reported: Claude Project created, GitHub repository connected, project instructions saved, and `mcp-server-dev` plugin installed. Not verified: Claude Code/local folder access in the Claude project, Claude project integration checks, Claude thread/permission UI checks, and Claude skill-picker verification. OpenCode (used as a free local-agent alternative) successfully inspected the local `learn-mcp` repository in read-only mode. The `build-mcp-server` skill is available in OpenCode, but this does **not** confirm Claude skill-picker verification or Claude's local folder access. |
 
 ## OpenCode Inspection (Free Workflow Alternative)
 
-- OpenCode successfully inspected the local `learn-mcp` repository in read-only mode and reviewed `AGENTS.md`, `step-00-readiness-check/README.md`, and the existing root `NOTES.md`.
-- This confirms local repository inspection is possible in OpenCode, but it does **not** verify Claude Code setup or Claude's local folder access.
+- OpenCode (used as a free local-agent alternative) successfully inspected the local `learn-mcp` repository in read-only mode and reviewed `AGENTS.md`, `step-00-readiness-check/README.md`, and the existing root `NOTES.md`.
+- The `build-mcp-server` skill is available in OpenCode. This was not verified through Claude's skill-picker UI.
+- This confirms local repository inspection and skill availability in OpenCode, but it does **not** verify Claude Code setup, Claude project integration, or Claude's local folder access.
 
 ## Reflection
 
@@ -45,4 +46,4 @@ Based on the existing root `NOTES.md`, updated to clearly separate completed che
 - [ ] Verify Claude can access the local project folder in the Claude project (not verified).
 - [ ] Verify Claude Project integration with the local repository (project/fork/instructions reported as set up, but not independently verified).
 - [ ] Complete the remaining Claude-project readiness checks from Step 00 check 7.
-- [ ] Review this `step-00-readiness-check/NOTES.md` in GitHub Desktop, then commit, tag, and push the final Step 00 update yourself (not done).
+- [ ] Review this newly proposed `step-00-readiness-check/NOTES.md` update in GitHub Desktop, then commit it, update the `step-00-done` tag to that final commit, and push. The previous NOTES commit and tag were pushed successfully (reported); this proposed update is still pending review, commit, tag update, and push.
