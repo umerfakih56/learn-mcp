@@ -60,7 +60,7 @@ Test both `greet` and `get_time`.
 ## Client Verification
 
 - Claude: Connected successfully. The `greet` tool was called successfully and returned `Hello, Umer!`.
-- ChatGPT: Not verified. Custom MCP server connection was unavailable on my current Free plan.
+- ChatGPT: Connected successfully. The `greet` tool was called successfully and returned `Hello, Umer!`.
 
 ## Reflection
 
